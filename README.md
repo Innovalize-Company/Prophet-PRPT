@@ -1,73 +1,121 @@
-# React + TypeScript + Vite
+# PROPHET (PRPT) - The Oracle of Memes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Prophet Logo](public/prophet-logo.svg)
 
-Currently, two official plugins are available:
+> **"Stop gambling. Start predicting."**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Prophet is the first **AI-powered neural network** designed to identify viral patterns in the meme economy before the pump. By aggregating social sentiment, whale wallet movements, and fresh contract deployments, Prophet provides a **"Virality Score"** for new tokens, giving you the edge in a chaotic market.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+### 🧠 Neural Analysis
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Deep learning models trained on 5 years of meme history to recognize patterns that precede potential moonshots.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 📡 Real-time Scan
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Live monitoring of **X (Twitter), Telegram, and Discord** API streams to detect trending topics and sentiment shifts instantly.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🎯 Sniper Execution
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Instant contract auditing and liquidity locking verification to ensure safety before you ape in.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### ⚡ Velocity Tracking
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Identifies viral velocity and momentum before it hits the mainstream, allowing for early entry.
+
+---
+
+## 🔮 The Oracle dApp
+
+Holding **$PRPT** grants access to the **Oracle dApp**, a dashboard that visualizes the Matrix.
+
+- **Sentiment Analysis**: Bullish/Bearish indicators based on natural language processing.
+- **Whale Watch**: Alerts when influential wallets make moves.
+- **Pattern Matching**: Detects themes (e.g., "Frog-Themed", "AI-Themed") gaining traction.
+
+---
+
+## 🗺️ Roadmap
+
+### PHASE 01: AWAKENING
+
+- [x] Protocol Launch
+- [ ] Initial Liquidity Burn
+- [ ] 1,000 Holders
+- [ ] CoinGecko Listing
+
+### PHASE 02: ASCENSION
+
+- [ ] Oracle dApp Beta
+- [ ] CEX Listings
+- [ ] 10,000 Holders
+- [ ] Viral Marketing Campaign
+
+### PHASE 03: DOMINATION
+
+- [ ] AI Trading Bot Release
+- [ ] Tier 1 Exchange Listings
+- [ ] DAO Governance
+- [ ] Merch Drop
+
+---
+
+## 📊 Tokenomics
+
+- **Total Supply**: 1,000,000,000 PRPT
+- **Liquidity**: 70% (Burned)
+- **Marketing/CEX**: 20%
+- **Team**: 10% (Vested 1 Year)
+- **Tax**: 0/0 (No transaction tax)
+
+---
+
+## 🛠️ Tech Stack
+
+Built with cutting-edge web technologies for high performance and smooth visuals:
+
+- **React** (Vite)
+- **TypeScript**
+- **Tailwind CSS** (Styling)
+- **Framer Motion** (Animations)
+- **GSAP** (Advanced Scroll Interactions)
+- **Lenis** (Smooth Scrolling)
+- **Lucide React** (Icons)
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- pnpm (recommended) or npm/yarn
+
+### Installation
+
+1.  **Clone the repository**
+
+    ```bash
+    git clone https://github.com/Innovalize-Company/Prophet-PRPT.git
+    cd Prophet-PRPT
+    ```
+
+2.  **Install dependencies**
+
+    ```bash
+    pnpm install
+    ```
+
+3.  **Run the development server**
+
+    ```bash
+    pnpm dev
+    ```
+
+4.  **Build for production**
+    ```bash
+    pnpm build
+    ```
